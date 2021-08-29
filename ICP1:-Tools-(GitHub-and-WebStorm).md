@@ -1,5 +1,5 @@
 Installed and opened the project folder on Webstorm.
-
+[[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/webstorm1.png|alt=installed]]
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/Webstorm.png|alt=webstorm]]
 
 Created a new repository named ‘WebMobile_2021F’
