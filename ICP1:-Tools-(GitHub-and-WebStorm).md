@@ -1,3 +1,7 @@
+Installed and opened the project folder on Webstorm.
+
+[[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/Webstorm.png|alt=webstorm]]
+
 Created a new repository named ‘WebMobile_2021F’
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/create_repo1.png|alt=CreateRepo1]]
@@ -23,4 +27,10 @@ Created a branch named ICP1 and added an HTML file named index.html in the Sourc
 Updated the README file in the repository.
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/readme.png|alt=readme]]
+
+Forking the repository facebook/react
+
+[[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP1/Documentation/fork.png|alt=forkreact]]
+
+END
 
