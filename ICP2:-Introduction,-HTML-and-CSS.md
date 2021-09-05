@@ -1,6 +1,6 @@
-HTML Task:
+# HTML Task:
 
-Note: In the video, I have shown an iframe tag to add a youtube video. But, in class, Instructor asked specifically to use the video tag. So I have updated my code with a video tag and changed the wiki.
+### Note: In the video, I have shown an iframe tag to add a youtube video. But, in class, Instructor asked specifically to use the video tag. So I have updated my code with a video tag and changed the wiki.
 
 The task is to use as many possible tags available in HTML.
 
@@ -12,11 +12,11 @@ I have mentioned the used tags according to requirements in the comments. below 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/html1.png|alt=html1]]
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/html2.png|alt=html2]]
 
-CSS Task:
+# CSS Task:
 
 We have 2 tasks for CSS. please find below solutions for each.
 
-Image 1: Google task
+## Image 1: Google task
 
 I have added a notification bell icon, profile image and The recent tabs grid is under the search bar.
 
@@ -31,11 +31,11 @@ The CSS code for the grid-like structure of recent tabs, under the search bar.
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/gcss2.png|alt=gcss2]]
 
-The result:
+### The result:
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/google.png|alt=result1]]
 
-Image 2: Cube-shaped colors
+## Image 2: Cube-shaped colors
 
 The following is the code for cube-shaped colors using div, span, and CSS.
 
@@ -45,8 +45,8 @@ The CSS code for the cubes to display as a 3x3 structure in the middle of the sc
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/cube2.png|alr=cube2]]
 
-The result:
+### The result:
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/cubes.png|alt=result2]]
 
-END
+# END
