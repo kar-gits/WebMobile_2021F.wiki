@@ -1,5 +1,7 @@
 HTML Task:
 
+Note: In the video, I have shown an iframe tag to add a youtube video. But, in class, Instructor asked specifically to use the video tag. So I have updated my code with a video tag and changed the wiki.
+
 The task is to use as many possible tags available in HTML.
 
 [[https://github.com/kar-gits/WebMobile_2021F/blob/main/2021F_Web/ICP2/Documentation/htmlcode.png|alt=htmlcode1]]
