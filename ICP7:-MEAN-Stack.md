@@ -1,3 +1,6 @@
+Name: Karthik Yanagandula
+Team Number: 6
+
 As part of this ICP task we have learned the CRUD(Create, Read, Update and Delete) Operations and the basics of node.js, Express, Mongodb. Established the connection so that front-end and back-end can communicate with each other. Initial requirements for this ICP task is to install mongodb and we have used the documentation provided in lesson plan as reference for installation.
 
 For this ICP we have used local connection instead of using with cloud and have started and connected to the mongodb using below commands:
